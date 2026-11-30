@@ -373,6 +373,20 @@
   color: var(--ink);
 }
 .shot .room-booking { background: #e5ebdf; }
+.square-booking-embed { margin-top: 2rem; background: #fff; border: 1px solid #304a3240; border-radius: 16px; padding: clamp(.5rem, 2vw, 1.5rem); min-height: 650px; }
+.square-booking-embed iframe { display: block; width: 100%; max-width: 100%; min-height: 650px; border: 0; }
+.room-booking .booking-fallback { font-size: .95rem; }
+.booking-fallback a { text-decoration: underline; text-underline-offset: .2em; }
+.photo-booking-heading { margin: 2rem 0 1rem; font-size: 1.35rem; }
+.photo-booking-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.photo-booking-card { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.5rem; border: 1px solid #304a3240; border-radius: 16px; background: #f8f8f5; transition: box-shadow .2s, border-color .2s; }
+.photo-booking-card h4 { margin: 0; font: 600 1.5rem/1.2 "Playfair Display", serif; }
+.photo-booking-card p { margin: 0; }
+.photo-booking-card strong { font-size: 1.5rem; margin-top: auto; }
+.photo-booking-card span { display: block; background: var(--green); color: var(--paper); padding: .75rem 1rem; border-radius: 999px; font-weight: 700; }
+.photo-booking-card:hover { border-color: var(--green); box-shadow: 0 5px 14px #153a1b18; }
+.photo-booking-card:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+@media (max-width: 850px) { .photo-booking-grid { grid-template-columns: 1fr; } }
 .room-booking h2 {
   margin: 0;
   font: 800 clamp(2.7rem, 7vw, 6.5rem)/.95 Manrope, sans-serif;
@@ -383,6 +397,10 @@
 .booking-options article { border: 1px solid currentColor; padding: clamp(1rem, 3vw, 2rem); }
 .booking-options h3 { font: 600 clamp(1.5rem, 3vw, 2.25rem)/1.15 "Playfair Display", serif; margin: 0; }
 .booking-options .booking-status { margin-bottom: 0; font-size: .95rem; font-weight: 700; }
+.booking-options .eyebrow { margin-top: 0; font-size: .75rem; }
+.mix-file-guide { margin-top: 1.5rem; padding-block: 1rem; border-block: 1px solid #0d100c40; }
+.mix-file-guide summary { cursor: pointer; font-weight: 700; padding-block: .5rem; }
+.mix-file-guide p { max-width: 75ch; line-height: 1.65; }
 .room-booking .room-button,
 .room-booking .room-booking-link {
   display: inline-flex;
