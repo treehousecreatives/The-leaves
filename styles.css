@@ -383,6 +383,42 @@
 .booking-options article { border: 1px solid currentColor; padding: clamp(1rem, 3vw, 2rem); }
 .booking-options h3 { font: 600 clamp(1.5rem, 3vw, 2.25rem)/1.15 "Playfair Display", serif; margin: 0; }
 .booking-options .booking-status { margin-bottom: 0; font-size: .95rem; font-weight: 700; }
+.room-booking .room-button,
+.room-booking .room-booking-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48px;
+  max-width: 100%;
+  padding: .85rem 1.4rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 3px 0 #0d100c24;
+  transition: background .2s, color .2s, box-shadow .2s;
+}
+.room-booking .room-booking-link {
+  margin-left: 0;
+  background: transparent;
+  color: var(--ink);
+}
+.room-booking .room-button:hover,
+.room-booking .room-booking-link:hover {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 5px 0 #0d100c24;
+}
+.room-booking .room-button:focus-visible,
+.room-booking .room-booking-link:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
 @media (max-width: 600px) {
   .booking-options, .direction-sequence { grid-template-columns: 1fr; }
   .direction-sequence { gap: 0; }

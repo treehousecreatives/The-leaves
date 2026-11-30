@@ -157,3 +157,16 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
 @media (max-width: 500px) {
   .portfolio-gallery .work-grid { grid-template-columns: 1fr; }
 }
+
+#film .portfolio-embeds { align-items: start; }
+#film .portfolio-embeds article {
+  min-width: 0;
+  display: grid;
+  grid-template-rows: 3rem auto auto;
+}
+#film .portfolio-embeds h3 {
+  margin: 0;
+  align-self: center;
+  line-height: 1.25;
+}
+#film .portfolio-embeds p { margin: .85rem 0 0; font-size: .95rem; }
