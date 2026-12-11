@@ -1,0 +1,63 @@
+/* Phone layout: comfortable type and consistent portrait framing. */
+@media (max-width: 600px) {
+  html { -webkit-text-size-adjust: 100%; }
+  .pad { padding: 64px 6vw; }
+  header { padding-inline: 6vw; }
+  .hero { min-height: 90svh; padding: 110px 6vw 40px; }
+  .hero h1 { font-size: 11.5vw; line-height: 1.08; letter-spacing: -.045em; gap: .08em; }
+  .hero-bottom { gap: 16px; margin-top: 36px; }
+  .hero-bottom p { margin: 0; }
+  .hero-bottom [data-open-development] { justify-self: start; max-width: 100%; }
+  .intro h2, .section-head h2, .about h2, .founder-copy h2,
+  .contact h2, .process-title h2, .newsletter-section h2,
+  .development-guide h2, .work-gallery h2, .portfolio-media h2,
+  .portfolio-hero h1, .room-booking h2 {
+    font-size: clamp(2rem, 10vw, 3.5rem);
+    line-height: 1.08;
+    letter-spacing: -.04em;
+  }
+  .process-title h2 { font-size: 11vw; }
+  .branch h3 { font-size: 11vw; line-height: 1.05; letter-spacing: -.04em; }
+  .manifesto p { font-size: 10vw; line-height: 1.12; letter-spacing: -.04em; padding-block: 14px; }
+  .mobile-nav { line-height: 1.2; letter-spacing: -.035em; }
+  .intro-grid > *, .section-head > *, .contact-grid > *, .room-layout > *,
+  .newsletter-section > *, .booking-options > * { min-width: 0; }
+  .room-layout h1, .direction .room-layout h1 {
+    font-size: 10vw; line-height: 1.08; letter-spacing: -.04em;
+    overflow-wrap: normal;
+  }
+  .room-layout h2 { font-size: 1.9rem; line-height: 1.25; }
+  .room-page { padding-top: 104px; }
+  .room-page .room-art { width: 100%; margin: 0; transform: none; box-shadow: none; }
+  .room-layout img { display: block; max-width: 100%; }
+  .founder-photo-wrap { width: 100%; margin: 0 auto; }
+  .founder-photo-wrap img { display: block; width: 100%; max-width: 360px; margin-inline: auto; }
+  .founder-tag { max-width: 94%; font-size: .7rem; line-height: 1.5; }
+  .pillars article, .steps article {
+    min-height: 460px; padding: 24px 6vw 32px;
+    background-size: 100% 100%, 100% auto;
+    background-position: center, center top;
+    background-repeat: no-repeat;
+  }
+  .pillars article { background-image: linear-gradient(to bottom, #f1eee510, #f1eee5ed 70%, #f1eee5), var(--tile-image); }
+  .steps article { background-image: linear-gradient(to bottom, #cbd2b710, #cbd2b7ed 70%, #cbd2b7), var(--tile-image); }
+  .pillars small { margin-top: 190px; }
+  .pillars h3, .steps h3 { font-size: 2.5rem; line-height: 1.1; letter-spacing: -.035em; }
+  .steps h3 { margin-top: 180px; }
+  .pillars p, .steps p { font-size: 1rem; line-height: 1.65; }
+  .steps article:nth-child(n), .pillars article:nth-child(n) {
+    background-size: 100% 100%, 100% auto;
+    background-position: center, center top;
+  }
+  .steps article:nth-child(4) { background-position: center, center 65%; }
+  .work-grid, .portfolio-gallery .work-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .work-grid img, .portfolio-gallery .work-grid img { height: auto; aspect-ratio: 3 / 4; }
+  .portfolio-hero { padding-top: 110px; }
+  .portfolio-hero h1 em { line-height: 1.1; }
+  .portfolio-gallery { padding: 40px 6vw; }
+  .room-booking { padding: 24px 5vw; }
+  .room-booking .room-button, .room-booking .room-booking-link { width: 100%; }
+  .room-booking-link { margin-top: 12px; }
+  .newsletter-inline input, .newsletter-dialog input { font-size: 16px; }
+  footer { padding-inline: 6vw; }
+}
